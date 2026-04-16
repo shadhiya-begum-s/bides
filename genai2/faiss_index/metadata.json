@@ -1,0 +1,177 @@
+[
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 0,
+    "page": 1,
+    "text": "Personalized Learning Using Artificial\nIntelligence in Online Platforms\nBY\nSHADHIYA BEGUM S\nIII BCA B\nU23CA115"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 1,
+    "page": 2,
+    "text": "•AI studies student learning behavior\n•It tracks speed, accuracy, and mistakes\n•Content is adjusted for each student\n•Learning becomes more personalized\n•Students get questions based on their level\n•Videos are recommended automatically\n•Goal is to improve learning outcomes \nIntroduction to AI-Based Personalized Learning\nOnline learning platforms use Artificial Intelligence (AI)"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 2,
+    "page": 3,
+    "text": "How the Platform Uses AI for Personalization\n•AI collects student activity data\n•Monitors quiz scores and answers\n•Analyzes time taken to complete tasks\n•Identifies weak and strong topics\n•Detects common mistakes\n•Updates learning path continuously\n•Recommends suitable questions\n•Suggests related video lessons"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 3,
+    "page": 4,
+    "text": "AI Supporting Different\nTypes of LearnersSlow Learners\nProvides easier questions and repeated\nexplanations\nOffers extra practice and beginner-friendly\ncontent\nAverage Learners\nMaintains balanced difficulty levels\nReinforces concepts with regular feedback\nFast Learners\nProvides advanced questions quickly\nLimits repetition but may restrict\nexploration"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 4,
+    "page": 5,
+    "text": "Bias and Limitations of AI\nRecommendations\nAI depends only on past data\nMay wrongly label learner ability\nFast learners may feel bored\nSlow learners may feel underestimated\nRepeated content limits exploration\nCreativity may be reduced\nLearning paths become fixed\nEqual opportunities may be affected"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 5,
+    "page": 6,
+    "text": "Impact on Learning\nOpportunitiesStudents follow AI-decided paths\nLess exposure to new topics\nOver-personalization reduces choice\nLearners may lose curiosity\nDependence on AI increases\nHuman judgment is missing\nDiverse learning styles are ignored\nGrowth beyond AI limits is difficult"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 6,
+    "page": 7,
+    "text": "Practical Improvements\nand SolutionsAllow students to override AI\nsuggestions\nProvide optional advanced content\nAdd “Explore Freely” mode\nCombine AI with teacher guidance\nUpdate AI models regularly\nGive students control over\ndifficulty\nEncourage self-paced exploration\nBalance AI support with freedom"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 7,
+    "page": 8,
+    "text": "AI makes learning personalized based\non student performance\nIt supports slow, average, and fast\nlearners differently\nAI recommendations can sometimes\nlimit freedom and create bias\nA balance between AI guidance and\nstudent choice is necessary\nCONCLUSION"
+  },
+  {
+    "doc_id": "69a6fdc26b7b4c73a70888051a993f85",
+    "source": "U23CA115_SHADHIYA BEGUM S_Assessment.pdf",
+    "chunk_index": 8,
+    "page": 9,
+    "text": "Thank You"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 0,
+    "page": 1,
+    "text": "[Paragraph 1]\n4. Who Should Be Using Flutter?\n\n[Paragraph 3]\nFlutter is suitable for everyone, whether you are working in a company or building apps just for learning or fun. Anyone who wants to develop modern applications should consider using Flutter with Dart for their next project.\n\n[Paragraph 5]\n1.4.1 Teams, Project Leads, and CTOs\n\n[Paragraph 7]\nFlutter is very useful for companies and development teams because it:\n\n[Paragraph 8]\nIncreases productivity\n\n[Paragraph 9]\nImproves collaboration\n\n[Paragraph 10]\nReduces development effort\n\n[Paragraph 12]\nTraditional Problem:\n\n[Paragraph 14]\nBefore Flutter, companies had to:\n\n[Paragraph 15]\nBuild separate apps for:\n\n[Paragraph 16]\nWeb\n\n[Paragraph 17]\niOS\n\n[Paragraph 18]\nAndroid"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 1,
+    "page": 1,
+    "text": "ragraph 15]\nBuild separate apps for:\n\n[Paragraph 16]\nWeb\n\n[Paragraph 17]\niOS\n\n[Paragraph 18]\nAndroid [Paragraph 20]\nEach platform needed a different team with different skills\n\n[Paragraph 21]\nThese teams found it difficult to work together\n\n[Paragraph 23]\nHow Flutter Solves This:\n\n[Paragraph 25]\nWith Flutter, one single team can build apps for:\n\n[Paragraph 27]\nWeb\n\n[Paragraph 28]\niOS\n\n[Paragraph 29]\nAndroid\n\n[Paragraph 31]\nAll developers use the same tools and skills.\n\n[Paragraph 32]\nThis makes collaboration easy and fast.\n\n[Paragraph 33]\nSo, for team leaders and CTOs, Flutter is an ideal choice to reduce cost, time, and effort.\n\n[Paragraph 35]\n1.4.2 Individual Developers\n\n[Paragraph 37]\nFlutter is also perfect for individual developers."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 2,
+    "page": 1,
+    "text": "h 35]\n1.4.2 Individual Developers\n\n[Paragraph 37]\nFlutter is also perfect for individual developers. [Paragraph 38]\nDevelopers often want to start new projects quickly\n\n[Paragraph 40]\nMany times, projects fail due to:\n\n[Paragraph 41]\nComplex setup.. Too many tools, SDKs, configurations, and files to manage.\n\n[Paragraph 42]\nLong configuration process.. Setting up Android Studio, dependencies, and UI files can take a lot of time in other frameworks.\n\n[Paragraph 44]\nFlutter Advantage:\n\n[Paragraph 46]\nFlutter has:\n\n[Paragraph 47]\nEasy setup\n\n[Paragraph 48]\nFast development\n\n[Paragraph 49]\nQuick testing\n\n[Paragraph 51]\nIf a developer wants to build:\n\n[Paragraph 53]\nA prototype\n\n[Paragraph 54]\nAn MVP (Minimum Viable Product)\n\n[Paragraph 55]\nFlutter helps to build and test ideas quickly"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 3,
+    "page": 1,
+    "text": "ph 54]\nAn MVP (Minimum Viable Product)\n\n[Paragraph 55]\nFlutter helps to build and test ideas quickly [Paragraph 57]\nSo, Flutter is ideal for developers who want to experiment and build fast.\n\n[Paragraph 59]\n1.4.3 Code School Students and Recent CS Graduates\n\n[Paragraph 61]\nToday, many students complete coding courses, which means:\n\n[Paragraph 62]\nThere is high competition for entry-level jobs\n\n[Paragraph 64]\nWhat Makes a Student Stand Out?\n\n[Paragraph 65]\nHaving a strong portfolio(projects, assignments, achievements)\n\n[Paragraph 66]\nHaving a published mobile app\n\n[Paragraph 68]\nFlutter helps students because:\n\n[Paragraph 69]\nOne app can work on both Android and iOS\n\n[Paragraph 70]\nIt is easier than ever to publish real apps"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 4,
+    "page": 2,
+    "text": "One app can work on both Android and iOS\n\n[Paragraph 70]\nIt is easier than ever to publish real apps [Paragraph 71]\nStudents can show real users and real projects in their resume\n\n[Paragraph 72]\nSo, Flutter is highly recommended for:\n\n[Paragraph 74]\nStudents\n\n[Paragraph 75]\nFresh computer science graduates\n\n[Paragraph 77]\n1.4.4 Open Source Developers\n\n[Paragraph 79]\nFlutter and Dart are:\n\n[Paragraph 80]\nOpen source\n\n[Paragraph 81]\nTheir:\n\n[Paragraph 82]\nTools\n\n[Paragraph 83]\nLibraries\n\n[Paragraph 84]\nFrameworks are all open source\n\n[Paragraph 86]\nThis means:\n\n[Paragraph 88]\nDevelopers can:\n\n[Paragraph 90]\nModify the code\n\n[Paragraph 91]\nContribute to Flutter\n\n[Paragraph 92]\nBuild their own tools\n\n[Paragraph 94]\nSo, Flutter is best for open-source contributors."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 5,
+    "page": 2,
+    "text": "aragraph 92]\nBuild their own tools\n\n[Paragraph 94]\nSo, Flutter is best for open-source contributors. [Paragraph 96]\n1.4.5 People Who Value Speed\n\n[Paragraph 98]\nFlutter is for people who want:\n\n[Paragraph 100]\nFast development\n\n[Paragraph 101]\nFast app performance\n\n[Paragraph 102]\nFast updates\n\n[Paragraph 104]\nWhy Flutter is Fast:\n\n[Paragraph 106]\nHot Reload:\n\n[Paragraph 108]\nShows changes instantly\n\n[Paragraph 109]\nQuick code writing\n\n[Paragraph 110]\nSub-second rebuild time - The app’s UI can rebuild (refresh) in less than one second.\n\n[Paragraph 112]\nDart Adds More Speed:\n\n[Paragraph 114]\nDart is:\n\n[Paragraph 115]\nStrictly typed\n\n[Paragraph 116]\nFully featured\n\n[Paragraph 118]\nIt helps:\n\n[Paragraph 120]\nReduce errors\n\n[Paragraph 121]\nDebug faster\n\n[Paragraph 122]\nAvoid repeated problems"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 6,
+    "page": 2,
+    "text": "[Paragraph 120]\nReduce errors\n\n[Paragraph 121]\nDebug faster\n\n[Paragraph 122]\nAvoid repeated problems [Paragraph 124]\nSo, Flutter is best for people who want speed without losing quality.\n\n[Paragraph 126]\n1.4.6 People Who Are “Lazy” (Smart Developers)\n\n[Paragraph 128]\nHere, “lazy” means smart developers who don’t want to redo solved problems.\n\n[Paragraph 130]\nFlutter gives:\n\n[Paragraph 131]\nA large collection of ready-made widgets\n\n[Paragraph 132]\nMaterial Design components already built\n\n[Paragraph 133]\nReady solutions for:\n\n[Paragraph 135]\nNavigation drawer\n\n[Paragraph 136]\nButtons\n\n[Paragraph 137]\nLayouts\n\n[Paragraph 138]\nUI components\n\n[Paragraph 140]\nSo developers:\n\n[Paragraph 142]\nDon’t waste time on UI design\n\n[Paragraph 143]\nCan focus on business logic"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 7,
+    "page": 2,
+    "text": "elopers:\n\n[Paragraph 142]\nDon’t waste time on UI design\n\n[Paragraph 143]\nCan focus on business logic [Paragraph 144]\nCan make their app unique\n\n[Paragraph 146]\n1.4.7 People Who Value Control\n\n[Paragraph 148]\nFlutter also gives full control to developers.\n\n[Paragraph 150]\nEvery part of the framework is open to customization\n\n[Paragraph 152]\nIf needed, developers can:\n\n[Paragraph 154]\nWrite custom rendering\n\n[Paragraph 155]\nControl animations\n\n[Paragraph 156]\nModify any layer of the app\n\n[Paragraph 158]\nSo, Flutter is best for developers who want:\n\n[Paragraph 160]\nFull flexibility\n\n[Paragraph 161]\nDeep customization\n\n[Paragraph 162]\nComplete control over the app\n\n[Paragraph 164]\n1.6 Other Mobile Development Options"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 8,
+    "page": 3,
+    "text": "[Paragraph 162]\nComplete control over the app\n\n[Paragraph 164]\n1.6 Other Mobile Development Options [Paragraph 166]\nBefore discussing Flutter as a choice, it is important to understand that developers should always think carefully before selecting any technology. Every tool has different strengths, and no single tool is perfect for all situations. Flutter also is not the correct answer 100% of the time. Therefore, knowing the alternatives helps you decide which method fits your project.\n\n[Paragraph 168]\n1.6.1 Native Development (iOS and Android)\n\n[Paragraph 170]\nThe first option is building native apps for iOS and Android.\n\n[Paragraph 172]\nThis method provides:\n\n[Paragraph 174]\nMaximum control\n\n[Paragraph 175]\nBest debugging tools\n\n[Paragraph 176]\nBest performance"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 9,
+    "page": 3,
+    "text": "ragraph 174]\nMaximum control\n\n[Paragraph 175]\nBest debugging tools\n\n[Paragraph 176]\nBest performance [Paragraph 179]\nHowever, the drawback is that you must write everything twice—once for Android and once for iOS.\n\n[Paragraph 180]\nIn companies, this usually means having separate developers for each platform.\n\n[Paragraph 181]\nThese teams have different skill sets, and they cannot easily help each other because the codebases are different.\n\n[Paragraph 183]\n1.6.2 Cross-Platform JavaScript Options\n\n[Paragraph 185]\nThe second option is using cross-platform tools that are based on JavaScript, such as:\n\n[Paragraph 187]\nWeb views\n\n[Paragraph 188]\nReact Native\n\n[Paragraph 190]\nThese are not bad choices.\n\n[Paragraph 191]\nIn fact, they remove many of the problems faced in native development."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 10,
+    "page": 3,
+    "text": "bad choices.\n\n[Paragraph 191]\nIn fact, they remove many of the problems faced in native development. [Paragraph 192]\nMost frontend web developers already know JavaScript, so they can easily help create mobile apps.\n\n[Paragraph 193]\nThis is why companies like Airbnb, Facebook, and Twitter have used React Native for major products.\n\n[Paragraph 194]\nHowever, these approaches also have disadvantages.\n\n[Paragraph 195]\nThe biggest issue is something called the JavaScript bridge.\n\n[Paragraph 197]\nHow the JavaScript Bridge Works\n\n[Paragraph 199]\nThe earliest mobile apps built using cross-platform ideas were simply web pages running inside WebKit (a browser engine).\n\n[Paragraph 200]\nThese were basically embedded websites."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 11,
+    "page": 3,
+    "text": "s running inside WebKit (a browser engine).\n\n[Paragraph 200]\nThese were basically embedded websites. [Paragraph 201]\nThe main problem with this approach was that manipulating the DOM was slow, expensive  and not suitable for high-quality mobile experiences.\n\n[Paragraph 202]\nNewer platforms improved this by creating a JavaScript bridge.\n\n[Paragraph 203]\nThe bridge lets JavaScript talk directly to native code.\n\n[Paragraph 204]\nAlthough this solves some issues, it still has limitations.\n\n[Paragraph 206]\nWhenever your app needs to communicate with the device’s rendering system, the JavaScript code must be compiled and sent across the bridge to native code.\n\n[Paragraph 207]\nIn a single interaction, this crossing happens twice:\n\n[Paragraph 209]\n1. From the platform to the apps"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 12,
+    "page": 4,
+    "text": "a single interaction, this crossing happens twice:\n\n[Paragraph 209]\n1. From the platform to the apps [Paragraph 210]\n2. From the app back to the platform\n\n[Paragraph 212]\nFlutter’s Advantage Over JavaScript-Based Tools\n\n[Paragraph 214]\nFlutter compiles directly to ARM native code, which is the type of code used by processors in modern phones, wearables, and IoT devices.\n\n[Paragraph 215]\nFlutter also has its own rendering engine.\n\n[Paragraph 217]\nThis means:\n\n[Paragraph 219]\nThe app runs natively\n\n[Paragraph 220]\nIt does not need to cross any JavaScript bridge\n\n[Paragraph 221]\nIt communicates directly with the device\n\n[Paragraph 222]\nIt controls every pixel on the screen\n\n[Paragraph 224]\nBecause there is no bridge, debugging is easier, and interactions are faster."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 13,
+    "page": 4,
+    "text": "creen\n\n[Paragraph 224]\nBecause there is no bridge, debugging is easier, and interactions are faster. [Paragraph 226]\n1.7 The Immediate Benefits of Flutter\n\n[Paragraph 228]\nDevelopers often feel skeptical about new technologies.\n\n[Paragraph 229]\nTheir concerns are valid:\n\n[Paragraph 231]\nNew technologies may change quickly\n\n[Paragraph 232]\nThey may lack features\n\n[Paragraph 233]\nThey may not be widely used\n\n[Paragraph 234]\nCompanies may abandon them\n\n[Paragraph 236]\nHowever, Flutter avoids many of these problems.\n\n[Paragraph 238]\n1.7.1 No JavaScript Bridge\n\n[Paragraph 240]\nThe JavaScript bridge, which is used in most cross-platform frameworks, is a major bottleneck.\n\n[Paragraph 241]\nIt reduces performance and makes debugging difficult."
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 14,
+    "page": 4,
+    "text": "works, is a major bottleneck.\n\n[Paragraph 241]\nIt reduces performance and makes debugging difficult. [Paragraph 242]\nScrolling and animations may not feel smooth.\n\n[Paragraph 243]\nFlutter avoids this completely.\n\n[Paragraph 244]\nIt compiles to native code and uses the Skia engine (the same one used by Chrome) to render.\n\n[Paragraph 245]\nTherefore, Dart code does not need runtime translation.\n\n[Paragraph 246]\nThis gives excellent performance and productivity.\n\n[Paragraph 248]\n1.7.2 Compile Time\n\n[Paragraph 250]\nDevelopers coming from native development—especially iOS—know how slow compile times can be.\n\n[Paragraph 252]\nFlutter’s compile times are much faster:\n\n[Paragraph 253]\nA full compile usually takes less than 30 seconds"
+  },
+  {
+    "doc_id": "5f5097387a7c40c0aa6aff2f9a19d869",
+    "source": "Notes Unit 1 (4,6).docx",
+    "chunk_index": 15,
+    "page": 4,
+    "text": "’s compile times are much faster:\n\n[Paragraph 253]\nA full compile usually takes less than 30 seconds [Paragraph 254]\nIncremental compiles take under a second, thanks to hot reload\n\n[Paragraph 255]\nThis makes development smoother and faster."
+  }
+]

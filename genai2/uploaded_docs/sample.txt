@@ -1,0 +1,702 @@
+// Flutter Mini-Project snippets
+// For each mini-project below: create a new Flutter project (flutter create project_name)
+// then replace lib/main.dart with the matching code block.
+// Each snippet is a single-file minimal example meant for learning and quick testing.
+
+/* -----------------------------------------------------------------------------
+1) Hello World Application
+-----------------------------	------------------------------------------------ */
+
+// File: hello_world_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(HelloWorldApp());
+
+class HelloWorldApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Hello World',
+      home: Scaffold(
+        appBar: AppBar(title: Text('Hello World')),
+        body: Center(child: Text('Hello, World!', style: TextStyle(fontSize: 24))),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+2) Profile Card UI
+----------------------------------------------------------------------------- */
+
+// File: profile_card_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(ProfileCardApp());
+
+class ProfileCardApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Profile Card',
+      theme: ThemeData(primarySwatch: Colors.teal),
+      home: Scaffold(
+        appBar: AppBar(title: Text('Profile Card')),
+        body: Center(
+          child: Card(
+            margin: EdgeInsets.all(24),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+            child: Padding(
+              padding: EdgeInsets.all(20),
+              child: Row(
+                children: [
+                  CircleAvatar(radius: 40, child: Icon(Icons.person, size: 40)),
+                  SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Alex Johnson', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                        Text('Flutter Developer', style: TextStyle(color: Colors.grey[700])),
+                        SizedBox(height: 8),
+                        Row(children: [Icon(Icons.email, size: 16), SizedBox(width: 6), Text('alex@example.com')])
+                      ],
+                    ),
+                  )
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+3) Counter Application
+----------------------------------------------------------------------------- */
+
+// File: counter_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(CounterApp());
+
+class CounterApp extends StatefulWidget {
+  @override
+  _CounterAppState createState() => _CounterAppState();
+}
+
+class _CounterAppState extends State<CounterApp> {
+  int _count = 0;
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Counter',
+      home: Scaffold(
+        appBar: AppBar(title: Text('Counter')),
+        body: Center(child: Text('Count: $_count', style: TextStyle(fontSize: 28))),
+        floatingActionButton: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            FloatingActionButton(
+              heroTag: 'inc',
+              child: Icon(Icons.add),
+              onPressed: () => setState(() => _count++),
+            ),
+            SizedBox(height: 8),
+            FloatingActionButton(
+              heroTag: 'dec',
+              child: Icon(Icons.remove),
+              onPressed: () => setState(() => _count--),
+            )
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+4) Simple Calculator
+----------------------------------------------------------------------------- */
+
+// File: calculator_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(SimpleCalculatorApp());
+
+class SimpleCalculatorApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Calculator',
+      home: CalculatorPage(),
+    );
+  }
+}
+
+class CalculatorPage extends StatefulWidget {
+  @override
+  _CalculatorPageState createState() => _CalculatorPageState();
+}
+
+class _CalculatorPageState extends State<CalculatorPage> {
+  final TextEditingController aCtrl = TextEditingController();
+  final TextEditingController bCtrl = TextEditingController();
+  String result = '';
+
+  void calculate(String op) {
+    final double a = double.tryParse(aCtrl.text) ?? 0;
+    final double b = double.tryParse(bCtrl.text) ?? 0;
+    double r;
+    switch (op) {
+      case '+':
+        r = a + b;
+        break;
+      case '-':
+        r = a - b;
+        break;
+      case '*':
+        r = a * b;
+        break;
+      case '/':
+        r = b == 0 ? double.nan : a / b;
+        break;
+      default:
+        r = 0;
+    }
+    setState(() => result = r.isNaN ? 'Error' : r.toString());
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Simple Calculator')),
+      body: Padding(
+        padding: EdgeInsets.all(16),
+        child: Column(
+          children: [
+            TextField(controller: aCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: 'A')),
+            TextField(controller: bCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: 'B')),
+            SizedBox(height: 12),
+            Wrap(spacing: 8, children: [
+              ElevatedButton(onPressed: () => calculate('+'), child: Text('+')),
+              ElevatedButton(onPressed: () => calculate('-'), child: Text('-')),
+              ElevatedButton(onPressed: () => calculate('*'), child: Text('*')),
+              ElevatedButton(onPressed: () => calculate('/'), child: Text('/')),
+            ]),
+            SizedBox(height: 20),
+            Text('Result: $result', style: TextStyle(fontSize: 20))
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+5) Login Form
+----------------------------------------------------------------------------- */
+
+// File: login_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(LoginApp());
+
+class LoginApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(home: LoginPage());
+  }
+}
+
+class LoginPage extends StatefulWidget {
+  @override
+  _LoginPageState createState() => _LoginPageState();
+}
+
+class _LoginPageState extends State<LoginPage> {
+  final _formKey = GlobalKey<FormState>();
+  String email = '', password = '';
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Login')),
+      body: Padding(
+        padding: EdgeInsets.all(16),
+        child: Form(
+          key: _formKey,
+          child: Column(
+            children: [
+              TextFormField(
+                decoration: InputDecoration(labelText: 'Email'),
+                validator: (v) => (v == null || !v.contains('@')) ? 'Enter valid email' : null,
+                onSaved: (v) => email = v ?? '',
+              ),
+              TextFormField(
+                decoration: InputDecoration(labelText: 'Password'),
+                obscureText: true,
+                validator: (v) => (v == null || v.length < 6) ? 'Min 6 chars' : null,
+                onSaved: (v) => password = v ?? '',
+              ),
+              SizedBox(height: 12),
+              ElevatedButton(
+                child: Text('Login'),
+                onPressed: () {
+                  if (_formKey.currentState?.validate() ?? false) {
+                    _formKey.currentState?.save();
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Welcome $email')));
+                  }
+                },
+              )
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+6) Todo List Application
+----------------------------------------------------------------------------- */
+
+// File: todo_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(TodoApp());
+
+class TodoApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) => MaterialApp(home: TodoPage());
+}
+
+class TodoPage extends StatefulWidget {
+  @override
+  _TodoPageState createState() => _TodoPageState();
+}
+
+class _TodoPageState extends State<TodoPage> {
+  final List<String> items = [];
+  final TextEditingController ctrl = TextEditingController();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Todo List')),
+      body: Column(
+        children: [
+          Padding(
+            padding: EdgeInsets.all(8),
+            child: Row(children: [
+              Expanded(child: TextField(controller: ctrl, decoration: InputDecoration(hintText: 'Add task'))),
+              IconButton(icon: Icon(Icons.add), onPressed: () { if (ctrl.text.isNotEmpty) { setState(() { items.add(ctrl.text); ctrl.clear(); }); } })
+            ]),
+          ),
+          Expanded(
+            child: ListView.builder(
+              itemCount: items.length,
+              itemBuilder: (context, i) => Dismissible(
+                key: Key(items[i] + i.toString()),
+                onDismissed: (_) => setState(() => items.removeAt(i)),
+                background: Container(color: Colors.red),
+                child: ListTile(title: Text(items[i])),
+              ),
+            ),
+          )
+        ],
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+7) Image Gallery
+----------------------------------------------------------------------------- */
+
+// File: gallery_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(GalleryApp());
+
+class GalleryApp extends StatelessWidget {
+  final List<String> images = List.generate(8, (i) => 'https://picsum.photos/seed/$i/400/400');
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Image Gallery',
+      home: Scaffold(
+        appBar: AppBar(title: Text('Image Gallery')),
+        body: Padding(
+          padding: EdgeInsets.all(8),
+          child: GridView.builder(
+            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, crossAxisSpacing: 8, mainAxisSpacing: 8),
+            itemCount: images.length,
+            itemBuilder: (context, i) => Image.network(images[i], fit: BoxFit.cover),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+8) Navigation Between Screens
+----------------------------------------------------------------------------- */
+
+// File: navigation_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(NavApp());
+
+class NavApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Navigation Demo',
+      routes: {
+        '/': (c) => HomeScreen(),
+        '/about': (c) => AboutScreen(),
+      },
+    );
+  }
+}
+
+class HomeScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text('Home')),
+    body: Center(
+      child: ElevatedButton(onPressed: () => Navigator.pushNamed(context, '/about'), child: Text('Go to About')),
+    ),
+  );
+}
+
+class AboutScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text('About')),
+    body: Center(child: Text('This is the about screen')),
+  );
+}
+
+/* -----------------------------------------------------------------------------
+9) List View with Custom Items
+----------------------------------------------------------------------------- */
+
+// File: custom_list_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(CustomListApp());
+
+class CustomListApp extends StatelessWidget {
+  final items = List.generate(12, (i) => {'title': 'Item $i', 'subtitle': 'Subtitle $i'});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(title: Text('Custom List')),
+        body: ListView.builder(
+          itemCount: items.length,
+          itemBuilder: (context, i) => Card(
+            margin: EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+            child: ListTile(
+              leading: CircleAvatar(child: Text(items[i]['title']!.split(' ').last)),
+              title: Text(items[i]['title']!),
+              subtitle: Text(items[i]['subtitle']!),
+              trailing: Icon(Icons.arrow_forward_ios),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+10) Bottom Navigation Bar App
+----------------------------------------------------------------------------- */
+
+// File: bottom_nav_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(BottomNavApp());
+
+class BottomNavApp extends StatefulWidget {
+  @override
+  _BottomNavAppState createState() => _BottomNavAppState();
+}
+
+class _BottomNavAppState extends State<BottomNavApp> {
+  int _index = 0;
+  final pages = [Center(child: Text('Home', style: TextStyle(fontSize: 24))), Center(child: Text('Search', style: TextStyle(fontSize: 24))), Center(child: Text('Profile', style: TextStyle(fontSize: 24)))];
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        body: pages[_index],
+        bottomNavigationBar: BottomNavigationBar(
+          currentIndex: _index,
+          onTap: (i) => setState(() => _index = i),
+          items: [BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'), BottomNavigationBarItem(icon: Icon(Icons.search), label: 'Search'), BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile')],
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+11) Theme Switcher (Light/Dark Mode)
+----------------------------------------------------------------------------- */
+
+// File: theme_switcher_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(ThemeSwitcherApp());
+
+class ThemeSwitcherApp extends StatefulWidget {
+  @override
+  _ThemeSwitcherAppState createState() => _ThemeSwitcherAppState();
+}
+
+class _ThemeSwitcherAppState extends State<ThemeSwitcherApp> {
+  bool dark = false;
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      theme: ThemeData.light(),
+      darkTheme: ThemeData.dark(),
+      themeMode: dark ? ThemeMode.dark : ThemeMode.light,
+      home: Scaffold(
+        appBar: AppBar(title: Text('Theme Switcher')),
+        body: Center(
+          child: SwitchListTile(
+            title: Text('Dark mode'),
+            value: dark,
+            onChanged: (v) => setState(() => dark = v),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+12) Form with Multiple Input Types
+----------------------------------------------------------------------------- */
+
+// File: multi_input_form_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(MultiInputFormApp());
+
+class MultiInputFormApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) => MaterialApp(home: MultiInputFormPage());
+}
+
+class MultiInputFormPage extends StatefulWidget {
+  @override
+  _MultiInputFormPageState createState() => _MultiInputFormPageState();
+}
+
+class _MultiInputFormPageState extends State<MultiInputFormPage> {
+  final _formKey = GlobalKey<FormState>();
+  String name = '';
+  String gender = 'male';
+  bool subscribe = false;
+  DateTime? dob;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Multi Input Form')),
+      body: Padding(
+        padding: EdgeInsets.all(12),
+        child: Form(
+          key: _formKey,
+          child: ListView(
+            children: [
+              TextFormField(decoration: InputDecoration(labelText: 'Name'), onSaved: (v) => name = v ?? ''),
+              DropdownButtonFormField<String>(value: gender, items: ['male', 'female', 'other'].map((g) => DropdownMenuItem(value: g, child: Text(g))).toList(), onChanged: (v) => setState(() => gender = v ?? gender)),
+              CheckboxListTile(title: Text('Subscribe'), value: subscribe, onChanged: (v) => setState(() => subscribe = v ?? false)),
+              ListTile(
+                title: Text(dob == null ? 'Select DOB' : 'DOB: ${dob!.toLocal().toString().split(' ')[0]}'),
+                trailing: Icon(Icons.calendar_today),
+                onTap: () async {
+                  final d = await showDatePicker(context: context, initialDate: DateTime(2000), firstDate: DateTime(1900), lastDate: DateTime.now());
+                  if (d != null) setState(() => dob = d);
+                },
+              ),
+              SizedBox(height: 10),
+              ElevatedButton(onPressed: () { _formKey.currentState?.save(); ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Saved: $name, $gender'))); }, child: Text('Save'))
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+13) Stopwatch/Timer Application
+----------------------------------------------------------------------------- */
+
+// File: stopwatch_main.dart
+import 'dart:async';
+import 'package:flutter/material.dart';
+
+void main() => runApp(StopwatchApp());
+
+class StopwatchApp extends StatefulWidget {
+  @override
+  _StopwatchAppState createState() => _StopwatchAppState();
+}
+
+class _StopwatchAppState extends State<StopwatchApp> {
+  Timer? _timer;
+  int _ms = 0;
+  bool running = false;
+
+  void _start() {
+    if (running) return;
+    running = true;
+    _timer = Timer.periodic(Duration(milliseconds: 100), (_) => setState(() => _ms += 100));
+  }
+
+  void _stop() { _timer?.cancel(); running = false; }
+  void _reset() => setState(() => _ms = 0);
+
+  @override
+  Widget build(BuildContext context) {
+    final seconds = (_ms / 1000).toStringAsFixed(1);
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(title: Text('Stopwatch')),
+        body: Center(child: Text('$seconds s', style: TextStyle(fontSize: 48))),
+        floatingActionButton: Row(
+          mainAxisAlignment: MainAxisAlignment.end,
+          children: [
+            FloatingActionButton(onPressed: _start, child: Icon(Icons.play_arrow)),
+            SizedBox(width: 8),
+            FloatingActionButton(onPressed: _stop, child: Icon(Icons.pause)),
+            SizedBox(width: 8),
+            FloatingActionButton(onPressed: _reset, child: Icon(Icons.stop)),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+14) Weather UI Clone (UI-only)
+----------------------------------------------------------------------------- */
+
+// File: weather_ui_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(WeatherUIApp());
+
+class WeatherUIApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        body: Container(
+          padding: EdgeInsets.symmetric(horizontal: 24, vertical: 48),
+          decoration: BoxDecoration(gradient: LinearGradient(colors: [Colors.blue.shade700, Colors.blue.shade200], begin: Alignment.topCenter, end: Alignment.bottomCenter)),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('San Francisco', style: TextStyle(color: Colors.white, fontSize: 34, fontWeight: FontWeight.bold)),
+              SizedBox(height: 8),
+              Text('Sunny', style: TextStyle(color: Colors.white70, fontSize: 20)),
+              SizedBox(height: 24),
+              Row(children: [Icon(Icons.wb_sunny, size: 80, color: Colors.yellow), SizedBox(width: 20), Text('26°C', style: TextStyle(color: Colors.white, fontSize: 56))]),
+              SizedBox(height: 24),
+              Expanded(
+                child: Align(
+                  alignment: Alignment.bottomCenter,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: List.generate(5, (i) => Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [Text('Mon', style: TextStyle(color: Colors.white)), SizedBox(height: 8), Icon(Icons.wb_cloudy, color: Colors.white), SizedBox(height: 6), Text('${20 + i}°', style: TextStyle(color: Colors.white))],
+                    )),
+                  ),
+                ),
+              )
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/* -----------------------------------------------------------------------------
+15) BMI Calculator
+----------------------------------------------------------------------------- */
+
+// File: bmi_main.dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(BMIApp());
+
+class BMIApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) => MaterialApp(home: BMICalcPage());
+}
+
+class BMICalcPage extends StatefulWidget {
+  @override
+  _BMICalcPageState createState() => _BMICalcPageState();
+}
+
+class _BMICalcPageState extends State<BMICalcPage> {
+  final TextEditingController wCtrl = TextEditingController();
+  final TextEditingController hCtrl = TextEditingController();
+  String result = '';
+
+  void calc() {
+    final double w = double.tryParse(wCtrl.text) ?? 0; // kg
+    final double h = double.tryParse(hCtrl.text) ?? 0; // cm
+    if (w <= 0 || h <= 0) { setState(() => result = 'Enter valid values'); return; }
+    final bmi = w / ((h / 100) * (h / 100));
+    setState(() => result = 'BMI: ${bmi.toStringAsFixed(1)}');
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('BMI Calculator')),
+      body: Padding(
+        padding: EdgeInsets.all(16),
+        child: Column(
+          children: [
+            TextField(controller: wCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: 'Weight (kg)')),
+            TextField(controller: hCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: 'Height (cm)')),
+            SizedBox(height: 12),
+            ElevatedButton(onPressed: calc, child: Text('Calculate')),
+            SizedBox(height: 12),
+            Text(result, style: TextStyle(fontSize: 20))
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// End of snippets
+
+/* NOTE:
+ - These are intentionally minimal single-file apps. For production or larger learning projects, split into files & add state management as needed.
+ - For network images (Image.network) ensure Android/iOS permissions if necessary.
+ - Replace package imports if you split code into multiple files.
+*/
